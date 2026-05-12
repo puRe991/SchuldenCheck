@@ -1,0 +1,6 @@
+# Keep repository content normalized as text so PR tooling does not
+# accidentally classify plain project files as binary.
+* text=auto eol=lf
+
+# Markdown documentation is always text.
+*.md text eol=lf
