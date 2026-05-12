@@ -1,0 +1,7 @@
+{
+  "debts": [
+    { "name": "Kreditkarte", "balance": "4200", "apr": "18.9", "minimum_payment": "120", "priority": 1 },
+    { "name": "Ratenkredit", "balance": "9500", "apr": "7.4", "minimum_payment": "210", "priority": 2 },
+    { "name": "Dispo", "balance": "1350", "apr": "12.2", "minimum_payment": "60", "priority": 3 }
+  ]
+}

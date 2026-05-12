@@ -1,5 +1,12 @@
-node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
 dist/
-.DS_Store
+*.egg-info/
+.venv/
 .env
 .env.local
+.DS_Store
